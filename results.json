@@ -1,0 +1,200 @@
+{
+ "route": {
+  "steps": 251,
+  "length_m": 61.5,
+  "slip_steps": 23,
+  "dr_final_err_m": 1.88,
+  "dr_max_err_m": 2.08,
+  "dr_final_err_pct": 3.1
+ },
+ "density_mass_wet": 1.017,
+ "samples_in_hdr_wet": [
+  0.505,
+  0.919,
+  0.987
+ ],
+ "density_mass_dry": 1.003,
+ "samples_in_hdr_dry": [
+  0.511,
+  0.895,
+  0.988
+ ],
+ "motion": {
+  "sigma_peak_slip_ignored": 1.93,
+  "sigma_peak_slip_aware": 2.73,
+  "sigma_aisle2_end_slip_ignored": 1.31,
+  "sigma_aisle2_end_slip_aware": 2.66,
+  "dr_err_aisle2_end": 1.92,
+  "sigma_end_slip_ignored": 1.93,
+  "sigma_end_slip_aware": 1.96,
+  "wet_zone_len_m": 5.0,
+  "wet_share_of_route": 0.081
+ },
+ "changed_beams": [
+  {
+   "beam_deg": -162.0,
+   "z_A": 2.917,
+   "z_B": 1.287,
+   "S2_d_to_map_B": 0.55,
+   "S2_dlogp": -5.664,
+   "S1_dlogp": -4.166
+  },
+  {
+   "beam_deg": -156.0,
+   "z_A": 2.241,
+   "z_B": 1.173,
+   "S2_d_to_map_B": 0.45,
+   "S2_dlogp": -5.652,
+   "S1_dlogp": -4.007
+  },
+  {
+   "beam_deg": -150.0,
+   "z_A": 1.781,
+   "z_B": 1.147,
+   "S2_d_to_map_B": 0.35,
+   "S2_dlogp": -5.052,
+   "S1_dlogp": -3.908
+  },
+  {
+   "beam_deg": -144.0,
+   "z_A": 1.505,
+   "z_B": 1.208,
+   "S2_d_to_map_B": 0.2,
+   "S2_dlogp": -1.854,
+   "S1_dlogp": -3.647
+  },
+  {
+   "beam_deg": 12.0,
+   "z_A": 7.037,
+   "z_B": 1.908,
+   "S2_d_to_map_B": 0.55,
+   "S2_dlogp": -5.539,
+   "S1_dlogp": -4.472
+  },
+  {
+   "beam_deg": 18.0,
+   "z_A": 2.917,
+   "z_B": 1.362,
+   "S2_d_to_map_B": 0.5,
+   "S2_dlogp": -5.663,
+   "S1_dlogp": -4.193
+  },
+  {
+   "beam_deg": 24.0,
+   "z_A": 2.272,
+   "z_B": 1.481,
+   "S2_d_to_map_B": 0.3,
+   "S2_dlogp": -4.231,
+   "S1_dlogp": -4.027
+  },
+  {
+   "beam_deg": 30.0,
+   "z_A": 1.827,
+   "z_B": 1.527,
+   "S2_d_to_map_B": 0.15,
+   "S2_dlogp": -1.118,
+   "S1_dlogp": -3.54
+  }
+ ],
+ "scan_contrast": [
+  {
+   "model": "S2 likelihood field",
+   "scenario": "A: unobstructed",
+   "valid_beams": 57,
+   "log_lik": 70.196,
+   "geo_mean_p": 3.4264,
+   "outlier_beams": 0,
+   "argmax_err_m": 0.04,
+   "std_x_m": 0.1224,
+   "std_y_m": 0.0412,
+   "p_true_cell": 0.0699
+  },
+  {
+   "model": "S2 likelihood field",
+   "scenario": "B: obstructed",
+   "valid_beams": 57,
+   "log_lik": 35.4242,
+   "geo_mean_p": 1.8617,
+   "outlier_beams": 5,
+   "argmax_err_m": 0.0,
+   "std_x_m": 0.1789,
+   "std_y_m": 0.0443,
+   "p_true_cell": 0.0527
+  },
+  {
+   "model": "S1 beam (discarded)",
+   "scenario": "A: unobstructed",
+   "valid_beams": 60,
+   "log_lik": 51.7577,
+   "geo_mean_p": 2.3694,
+   "outlier_beams": 0,
+   "argmax_err_m": 0.0,
+   "std_x_m": 0.0892,
+   "std_y_m": 0.0156,
+   "p_true_cell": 0.1629
+  },
+  {
+   "model": "S1 beam (discarded)",
+   "scenario": "B: obstructed",
+   "valid_beams": 60,
+   "log_lik": 19.8243,
+   "geo_mean_p": 1.3915,
+   "outlier_beams": 7,
+   "argmax_err_m": 0.0,
+   "std_x_m": 0.1083,
+   "std_y_m": 0.0226,
+   "p_true_cell": 0.1215
+  }
+ ],
+ "aliasing_P1": {
+  "argmax_err_m": 0.028,
+  "std_x_m": 0.34,
+  "std_y_m": 0.039,
+  "p_true_cell": 0.026,
+  "max_range_beams": 5,
+  "mass_near_truth": 0.212,
+  "best_wrong_xy": [
+   14.5,
+   10.5
+  ],
+  "best_wrong_dlog_lik": 0.0
+ },
+ "mcl": [
+  {
+   "method": "dead reckoning (M2 only)",
+   "rmse_m": 1.318,
+   "max_err_m": 2.076,
+   "final_err_m": 1.884,
+   "mean_ess": NaN,
+   "ms_per_update": NaN,
+   "obstructed_scans": NaN
+  },
+  {
+   "method": "MCL + S2, clear hall",
+   "rmse_m": 0.027,
+   "max_err_m": 0.091,
+   "final_err_m": 0.007,
+   "mean_ess": 359.176,
+   "ms_per_update": 1.606,
+   "obstructed_scans": 0.0
+  },
+  {
+   "method": "MCL + S2, unmapped obstacles",
+   "rmse_m": 0.028,
+   "max_err_m": 0.091,
+   "final_err_m": 0.006,
+   "mean_ess": 357.815,
+   "ms_per_update": 1.674,
+   "obstructed_scans": 127.0
+  },
+  {
+   "method": "MCL + S1 beam, unmapped obstacles",
+   "rmse_m": 0.019,
+   "max_err_m": 0.059,
+   "final_err_m": 0.005,
+   "mean_ess": 244.727,
+   "ms_per_update": 27.665,
+   "obstructed_scans": 127.0
+  }
+ ]
+}
