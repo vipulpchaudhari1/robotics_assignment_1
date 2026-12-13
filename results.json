@@ -175,7 +175,7 @@
    "max_err_m": 0.091,
    "final_err_m": 0.007,
    "mean_ess": 359.176,
-   "ms_per_update": 1.606,
+   "ms_per_update": 3.767,
    "obstructed_scans": 0.0
   },
   {
@@ -184,7 +184,7 @@
    "max_err_m": 0.091,
    "final_err_m": 0.006,
    "mean_ess": 357.815,
-   "ms_per_update": 1.674,
+   "ms_per_update": 4.404,
    "obstructed_scans": 127.0
   },
   {
@@ -193,7 +193,7 @@
    "max_err_m": 0.059,
    "final_err_m": 0.005,
    "mean_ess": 244.727,
-   "ms_per_update": 27.665,
+   "ms_per_update": 55.095,
    "obstructed_scans": 127.0
   }
  ]
