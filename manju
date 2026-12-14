@@ -1,0 +1,45 @@
+# Part B Google Form — Manjunath
+ 
+**BITS ID:** 2025AA05935  
+**Email:** Use your own BITS email when completing the form; do not copy an address from another member.
+ 
+> Review the wording so it reflects your own experience. Organization is listed as HPE based on the provided confirmation; verify the exact organization and department wording. Use the closest matching option if the sensor dropdown does not offer "camera."
+ 
+## Current Organization (Name & Website)
+Hewlett Packard Enterprise (HPE) — https://www.hpe.com
+ 
+## Department / Domain of your task
+ProLiant server health and telemetry. Replace this with the official department name if the form expects it.
+ 
+## Nature of your work
+I work on health monitoring and telemetry for HPE ProLiant servers.
+ 
+## Is there scope of using Mobile Robots in your work environment?
+**No** — mobile robots are not currently used in my work environment.
+ 
+## How does this assignment relate to your current or aspirational workplace? Which robotics concept(s) did you find directly applicable to your field?
+My work focuses on health monitoring and telemetry for ProLiant servers. The assignment's idea of associating a robot's observation with a reliable location relates to how server alerts need to identify the correct rack or machine. A temperature or fan reading is more useful when the operator also knows which device it came from and whether the reading is current. I found the distinction between the robot's motion estimate and its LiDAR observations especially relevant: telemetry also needs context and cross-checks, rather than being treated as an isolated value.
+ 
+## What practical insights did you gain about robot motion or sensing from the implementation?
+The simulation helped me see why odometry alone becomes unreliable over a long patrol: its position error reached about 1.88 m after 61.5 m. LiDAR corrections kept the simulated error to a few centimetres, including when some scans were affected by unmapped obstacles. I also learned that sensing uncertainty and position accuracy are not the same thing: the obstructed scan lowered the likelihood and widened uncertainty along the aisle, while the best position estimate remained within a few centimetres of the true position.
+ 
+## What was the most challenging or eye-opening part of the task?
+The most eye-opening result was the ambiguity between two identical aisles. A scan scored just as well in an aisle 6 m from the robot's true aisle, even though the robot could track its position accurately during the simulated patrol. This showed me that good tracking does not guarantee that a robot can determine its location after a restart. Distinct landmarks or aisle identifiers could be important in a real server hall.
+ 
+## How did this activity strengthen your technical or analytical thinking skills?
+The activity gave me practice tracing an overall sensor score back to individual measurements. Comparing the same scan setup with and without obstacles helped me understand which beams changed and why the position estimate did not shift much. It also encouraged me to evaluate more than one metric, including position error, uncertainty and processing time, before choosing a model.
+ 
+## How would you apply these skills in a future project or work situation?
+For a ProLiant health-telemetry project, I would test how a monitoring workflow responds to a gap in one fan's readings. I would replay the same controlled telemetry with all samples present and with a short sample gap, keeping other conditions unchanged. I would measure whether the system flags stale data promptly and recovers when reporting resumes. I would also check that the event history distinguishes missing telemetry from a confirmed fan failure.
+ 
+## Which specific mobile-robot sensing component is most critical in tasks in your domain?
+**Camera** — an RGB camera could read server status indicators and rack labels, while a thermal camera could help identify hot spots. LiDAR would support navigation through the server aisles.
+ 
+## Agreement: AI/ML integration is essential for successful deployment in complex real-world scenarios
+**4 — Agree.** AI/ML can help robots interpret changing scenes, but reliable controls and independent safety protections are also necessary.
+ 
+## Rate the effectiveness of the ML approach learned in the assignment for solving a practical problem in your field
+**4 out of 5 stars.** The simulation demonstrated how probabilistic sensing can support monitoring, but the approach would need validation with real facility and telemetry data.
+ 
+## Give an example of a specific task in your domain where a mobile robot could significantly improve efficiency
+A mobile robot could patrol ProLiant server aisles, read rack labels and visible health indicators, capture thermal images, and associate observations with rack locations. It could send a location-tagged report when it sees a hot spot or an indicator that warrants inspection. This could help technicians prioritise manual checks; existing server telemetry and protection systems would remain authoritative for health decisions.
